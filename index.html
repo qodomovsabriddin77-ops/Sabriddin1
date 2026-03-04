@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sabriddin | Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body { font-family: "Inter", sans-serif; }
+    </style>
+  </head>
+
+  <body class="bg-white text-black">
+    <div class="mx-auto max-w-[1200px] px-6 md:px-16 py-8 md:py-10">
+      <!-- NAV qismi -->
+      <nav class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="./Images/logo_1.svg" alt="Logo" class="h-7 w-7" />
+          <h1 class="font-bold text-xl md:text-2xl">Sabriddin</h1>
+        </div>
+
+        <!-- MD dan yuqori qismi kompyutela uchun -->
+        <ul class="hidden md:flex items-center gap-10 text-sm font-medium">
+          <li><a href="#AboutMe" class="hover:underline">About Me</a></li>
+          <li><a href="#skills" class="hover:underline">Skills</a></li>
+          <li><a href="#projects" class="hover:underline">Project</a></li>
+          <li><a href="#contact" class="hover:underline">Contact Me</a></li>
+        </ul>
+
+        <div class="hidden md:block">
+          <a
+            href="#"
+            class="inline-flex items-center gap-2 rounded bg-black px-5 py-3 text-white font-semibold"
+          >
+            Resume
+            <img src="./Images/Icon_button.png" alt="" class="h-4 w-4" />
+          </a>
+        </div>
+
+        <!-- Responsive qismi mobilni uchun-->
+        <details class="relative md:hidden">
+          <summary class="list-none cursor-pointer">
+            <img src="./Images/Vector.svg" alt="Menu" class="h-6 w-6" />
+          </summary>
+
+          <ul
+            class="absolute right-0 mt-3 w-52 rounded-lg border bg-white p-2 shadow"
+          >
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#about">About Me</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#skills">Skills</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#projects">Project</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#contact">Contact Me</a>
+            </li>
+
+            <li class="mt-2">
+              <a
+                href="#"
+                class="block rounded bg-black px-3 py-2 text-center text-white font-semibold"
+              >
+                Resume
+              </a>
+            </li>
+          </ul>
+        </details>
+      </nav>
+
+      <!-- Asosiy qism -->
+      <main id="about" class="mt-12 md:mt-16 flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+        <!-- Left qismi -->
+        <div class="w-full md:max-w-[560px]">
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Hello I’m <span class="underline">Sabriddin</span>.<br />
+            Frontend Developer<br />
+            Based In Uzbekistan.
+          </h1>
+
+          <p class="mt-6 text-sm md:text-base text-gray-700 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut neque placeat
+            ratione quod itaque, magni architecto temporibus aliquid facere.
+            Velit debitis voluptates voluptatibus commodi eligendi doloribus laborum.
+          </p>
+
+          <div class="mt-8 flex items-center gap-4">
+            <img src="./Images/Button_1.svg" alt="Social 1" />
+            <img src="./Images/Button_2.svg" alt="Social 2" />
+            <img src="./Images/Button_3.svg" alt="Social 3" />
+            <img src="./Images/Button_4.svg" alt="Social 4" />
+          </div>
+        </div>
+
+        <!-- Right qismi rasm -->
+        <div class="w-full md:w-auto  flex justify-center md:items-center">
+          <img
+            src="./Images/Boys.svg"
+            alt="Illustration"
+            class="w-[280px] md:w-[680px] "
+          />
+        </div>
+      </main>
+
+      <!-- SKILLS -->
+      <section id="skills" class="mt-16 md:mt-24">
+        <h2 class="text-center font-extrabold text-4xl md:text-5xl">My Skills</h2>
+
+        <div class="mt-10 grid grid-cols-2 md:grid-cols-5 gap-6">
+          <!-- Skill card -->
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-git.svg" alt="Git" class="h-10 w-10" />
+            <p class="font-bold">Git</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-javscript.svg" alt="JavaScript" class="h-10 w-10" />
+            <p class="font-bold">JavaScript</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-sass.svg" alt="Sass/Scss" class="h-10 w-10" />
+            <p class="font-bold">Sass/Scss</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-nest.svg" alt="Nest.js" class="h-10 w-10" />
+            <p class="font-bold">Nest.js</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-storybook.svg" alt="Storybook" class="h-10 w-10" />
+            <p class="font-bold">Storybook</p>
+          </div>
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-javscript.svg" alt="Git" class="h-10 w-10" />
+            <p class="font-bold">JavaScript</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-git.svg" alt="JavaScript" class="h-10 w-10" />
+            <p class="font-bold">Git</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-nest.svg" alt="Sass/Scss" class="h-10 w-10" />
+            <p class="font-bold">Nest.js</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-sass.svg" alt="Nest.js" class="h-10 w-10" />
+            <p class="font-bold">Sass/Scss</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-storybook.svg" alt="Storybook" class="h-10 w-10" />
+            <p class="font-bold">Storybook</p>
+          </div>
+
+          
+        </div>
+      </section>
+
+      <!-- Keyingi co'delar shu sectionlarga yozilishi garak -->
+   <section id="AboutMe" class="mt-20 md:mt-28 flex flex-col md:flex-row items-center gap-12">
+  
+  <!-- Image -->
+  <div class="w-full md:w-1/2 flex justify-center">
+    <img 
+      src="./Images/About_boy.svg" 
+      alt="About image"
+      class="w-64 sm:w-80 md:w-full max-w-[450px]"
+    >
+  </div>
+
+  <!-- Text -->
+  <div class="w-full md:w-1/2">
+    <h1 class="font-bold text-3xl sm:text-4xl md:text-5xl mb-8 text-center md:text-left">
+      <span class="font-normal">About</span> Me
+    </h1>
+
+    <p class="mb-6 text-sm sm:text-base text-gray-700 leading-relaxed">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Eveniet molestiae laborum mollitia saepe eius omnis.
+    </p>
+
+    <p class="mb-6 text-sm sm:text-base text-gray-700 leading-relaxed">
+      Quia perferendis error, inventore veritatis ipsum illum sapiente.
+      A natus itaque voluptatibus neque praesentium.
+    </p>
+
+    <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+      Atque quis suscipit dolore nulla expedita quasi hic officia nostrum.
+      Natus dicta aspernatur, corrupti quae id rerum.
+    </p>
+  </div>
+
+</section>
+    </div>
+  </body>
+</html>
+```
